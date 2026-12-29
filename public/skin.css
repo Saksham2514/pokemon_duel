@@ -245,3 +245,8 @@ input:focus,select:focus{outline:2px solid var(--gold2);outline-offset:1px}
 @media (max-width: 900px) { #dock #actions { max-height: 36vh; } }
 .drevo{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:8px 0}
 .drevo .slotx{margin-top:6px;display:flex;flex-wrap:wrap;gap:4px}
+/* Stable phone layout: the dock keeps the same height on your turn, the opponent's turn and while waiting, so the board never resizes between turns */
+@media (max-width: 900px) {
+  #game #dock .banner { height: 32px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #game #dock #actions { height: 60px; min-height: 60px; max-height: 60px; box-sizing: border-box; overflow-y: auto; overflow-x: hidden; }
+}

@@ -179,6 +179,10 @@ Single Pokémon in the shop now cost C 🪙1,000 · UC 3,000 · R 10,000 · EX 2
 - **Illusion** (Zoroark/Zorua): before a battle, a defender that has not yet fought may swap places with an un-battled Illusion holder (bench or field). Humans get a prompt ("Illusion! … or fight normally"), bots decide randomly.
 - 18 new automated checks (test/abilities.js now 98).
 
+## v10.105 — Stable phone layout between turns
+
+- **Fixed:** on phones the board jumped taller/shorter when the turn changed, because the bottom panel shrank to a single "Waiting…" line on the opponent's turn and the turn banner changed height. The banner (32 px) and the action panel (60 px, scrolls inside if it has more content, e.g. many plates) now keep a fixed size on screens up to 900 px wide, so the board stays put on your turn, the opponent's turn, choices and battles. Measured on 390×780 (board 503 px), 360×640 and 412×915; the board is about 35 px taller than with a 96 px panel.
+
 ## v10.104 — Mini Arena board picker
 
 - **New:** a board selector next to the Mini Arena buttons (Free Play): *Standard 3×5* (13 points, the default), *Short 3×4* (10), *Wide 5×4* (18) and *Large 5×5* (23). All use 4 Pokémon per side. Players only match others who chose the same board; the Collection PvP buttons always use the standard Mini board.
